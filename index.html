@@ -56,7 +56,7 @@ footer p{max-width:none}
 <body>
 <header><div class="wrap"><nav>
 <a class="brand" href="/">.jos</a>
-<a href="#start">Start</a><a href="#example">Example</a><a href="#validate">Validate</a><a href="#tools">Tools</a><a href="#releases">Releases</a>
+<a href="/craft">Craft Demo</a><a href="#start">Start</a><a href="#example">Example</a><a href="#validate">Validate</a><a href="#tools">Tools</a><a href="#releases">Releases</a>
 <a href="https://github.com/josfox-jos/jos-spec">Specification</a><a href="https://github.com/josfox-jos/jos">GitHub</a>
 </nav></div></header>
 
@@ -65,7 +65,7 @@ footer p{max-width:none}
 <h1>The intention is the atom of AI.</h1>
 <p class="lead"><strong>.jos</strong> is an open format, two reference kernels and a conformance kit for AI work you can save, verify and run again on any agent, any platform, any machine.</p>
 <p class="def">A <code>.jos</code> document is JSON that declares an intention: <em>what</em> is intended, <em>when</em> it is done (success criteria) and <em>what to avoid</em> (guardrails and limits). A kernel checks it before it runs, verifies it after, and leaves a receipt per step and a hash-chained ledger per run. Media type <code>application/vnd.jos+json</code>.</p>
-<div class="row"><a href="#start"><button>Start in one minute</button></a><a href="https://github.com/josfox-jos/jos-spec"><button class="alt">Read the specification</button></a></div>
+<div class="row"><a href="/craft"><button>Try Interactive Craft Demo</button></a><a href="#start"><button class="alt">Start in one minute</button></a><a href="https://github.com/josfox-jos/jos-spec"><button class="alt">Read the specification</button></a></div>
 </div>
 
 <section id="start">
@@ -119,10 +119,11 @@ jos ledger verify &lt;run_&gt;    # every hash recomputed, chain continuous, run
 <tr><th>Tool</th><th>What it is</th><th>Get it</th></tr>
 <tr><td><a href="https://www.npmjs.com/package/@josfox/jos-core">@josfox/jos-core</a></td><td>Reference kernel in JavaScript: validates and runs .jos, a receipt per step and a ledger per run. Zero dependencies, no network.</td><td><code>npm install @josfox/jos-core</code></td></tr>
 <tr><td><a href="https://pypi.org/project/jos-core/">jos-core</a> (Python)</td><td>The same kernel in Python, same ids and ledgers.</td><td><code>pip install jos-core</code></td></tr>
+<tr><td><a href="https://crates.io/crates/jos">jos</a> · <a href="https://crates.io/crates/jos-core">jos-core</a> (Rust)</td><td>Native Rust kernel and CLI (<a href="https://github.com/josfox-jos/jos-rs">josfox-jos/jos-rs</a>): RFC 8785 JCS, SHA-256 <code>art_</code> IDs, and companion crates (<code>athena-jos</code>, <code>foxtana</code>, <code>alaia</code>, <code>krmen</code>, <code>josfox</code>).</td><td><code>cargo add jos</code></td></tr>
 <tr><td><a href="https://www.npmjs.com/package/@josfox/jos">@josfox/jos</a></td><td>The <code>jos</code> command line: documents, runs, ledger, meter, projects, agents, services, secrets, <code>jos serve</code> (HTTP, MCP, A2A).</td><td><code>npm install -g @josfox/jos</code></td></tr>
 <tr><td><a href="https://www.npmjs.com/package/@josfox/jos-cli">@josfox/jos-cli</a></td><td>Client of .jos hubs: pair a device, send and read tasks over A2A, bridge to MCP.</td><td><code>npm install -g @josfox/jos-cli</code></td></tr>
 <tr><td><a href="https://www.npmjs.com/package/josctl">josctl</a> · <a href="https://www.npmjs.com/package/josfox">josfox</a> · <a href="https://www.npmjs.com/package/foxctl">foxctl</a></td><td>Controller, starting point, services CLI.</td><td><code>npm install -g josctl josfox foxctl</code></td></tr>
-<tr><td><a href="https://marketplace.visualstudio.com/items?itemName=JOSFOX.josfox-jos">VS Code extension</a></td><td>.jos for VS Code, Cursor, Windsurf and Antigravity: schema validation and the jos console.</td><td>Visual Studio Marketplace</td></tr>
+<tr><td><a href="https://marketplace.visualstudio.com/items?itemName=JOSFOX.josfox-jos">VS Code</a> &amp; <a href="https://open-vsx.org/extension/JOSFOX/josfox-jos">Open VSX</a> extension</td><td>.jos for VS Code, Cursor, Windsurf and Google Antigravity: schema validation and the jos console.</td><td>VS Marketplace · Open VSX</td></tr>
 </table></div>
 <p class="small">Native to the agent protocols: <code>jos serve --mcp</code> is an MCP server; <code>jos serve --http</code> publishes an A2A agent card at <code>/.well-known/agent.json</code> and accepts tasks whose payload is a .jos.</p>
 </section>
@@ -142,7 +143,7 @@ jos ledger verify &lt;run_&gt;    # every hash recomputed, chain continuous, run
 </main>
 
 <footer><div class="wrap">
-<p><a href="https://github.com/josfox-jos/jos">josfox-jos/jos</a> · <a href="https://github.com/josfox-jos/jos-spec">jos-spec</a> · <a href="https://www.npmjs.com/~josfox">npm</a> · <a href="https://pypi.org/project/jos-core/">PyPI</a> · <a href="https://marketplace.visualstudio.com/items?itemName=JOSFOX.josfox-jos">VS Code</a></p>
+<p><a href="/craft">jos.mx/craft</a> · <a href="https://github.com/josfox-jos/jos">josfox-jos/jos</a> · <a href="https://github.com/josfox-jos/jos-spec">jos-spec</a> · <a href="https://www.npmjs.com/~josfox">npm</a> · <a href="https://pypi.org/project/jos-core/">PyPI</a> · <a href="https://crates.io/crates/jos">crates.io</a> · <a href="https://marketplace.visualstudio.com/items?itemName=JOSFOX.josfox-jos">VS Code</a> · <a href="https://open-vsx.org/extension/JOSFOX/josfox-jos">Open VSX</a></p>
 <p>Code under Apache-2.0, specification text under CC BY 4.0. Sponsored by <a href="https://josfox.ai">JOSFOX</a> and JOSFOX.AI.</p>
 </div></footer>
 
